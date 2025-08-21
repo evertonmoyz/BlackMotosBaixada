@@ -1,0 +1,151 @@
+/* ===== Reset & Base ===== */
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { height:100%; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color:#333;
+  background:
+    linear-gradient(0deg, rgba(0,0,0,0.03), rgba(0,0,0,0.03)),
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"><rect width="16" height="16" fill="%23f0f0f0"/><path d="M0 0h16v16H0z" fill="none"/></svg>');
+  background-attachment: fixed;
+}
+
+/* ===== Topbar ===== */
+.topbar {
+  background:#0f0f0f;
+  color:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:8px 16px;
+  font-size:14px;
+}
+.topbar a { color:#fff; text-decoration:none; margin-left:14px; }
+.topbar a:hover { text-decoration:underline; }
+
+.search-form { display:flex; gap:8px; }
+.search-form input {
+  height:34px; padding:0 10px; border-radius:6px; border:1px solid #333; background:#1a1a1a; color:#fff; min-width:220px;
+}
+.search-form button {
+  height:34px; padding:0 12px; border:none; border-radius:6px; background:#0066e6; color:#fff; cursor:pointer;
+}
+.search-form button:hover { background:#004fba; }
+
+/* ===== Header / Nav ===== */
+.main-header {
+  position: sticky; top:0; z-index: 50;
+  background:#141414; color:#fff;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 20px; border-bottom:1px solid #1f1f1f;
+}
+.logo { font-weight:bold; font-size:22px; }
+.main-nav a {
+  color:#fff; text-decoration:none; margin-left:18px; font-weight:bold; padding:6px 2px;
+  border-bottom:2px solid transparent;
+}
+.main-nav a:hover { border-bottom-color:#fff; }
+.main-nav a.active { border-bottom-color:#ffd400; }
+
+/* ===== Hero ===== */
+.hero {
+  position:relative; overflow:hidden;
+  background: url('https://source.unsplash.com/1600x500/?motorcycle,road') center/cover no-repeat;
+  min-height: 340px; display:flex; align-items:center; justify-content:center;
+}
+.hero::after { /* leve overlay */
+  content:""; position:absolute; inset:0; background:rgba(0,0,0,0.35);
+}
+.hero-inner {
+  position:relative; z-index:1; color:#fff; text-align:center; padding:40px 20px;
+}
+.hero h1 { font-size:36px; margin-bottom:8px; }
+.hero p { font-size:18px; opacity:0.95; }
+
+.cta-estoque {
+  position:absolute; right:20px; top:20px; z-index:2;
+  background:#ffd400; color:#111; font-weight:bold; text-decoration:none;
+  padding:10px 16px; border-radius:8px; box-shadow:0 6px 16px rgba(0,0,0,0.2);
+}
+.cta-estoque:hover { filter:brightness(0.95); }
+
+/* ===== Seções ===== */
+main { max-width:1200px; margin: 0 auto; padding: 20px; }
+.destaques h2, .categoria h2, .category-block h3 { text-align:center; margin: 24px 0 10px; }
+
+/* ===== Carrossel de motos ===== */
+.motos-container {
+  display:flex; gap:20px;
+  overflow-x:auto; scroll-behavior:smooth;
+  padding: 16px 20px 20px 14px; /* leve recuo à esquerda para não cortar o 1º card */
+}
+.motos-container::-webkit-scrollbar { height:8px; }
+.motos-container::-webkit-scrollbar-track { background:#e9e9e9; border-radius:4px; }
+.motos-container::-webkit-scrollbar-thumb { background:#0066e6; border-radius:4px; }
+.motos-container::-webkit-scrollbar-thumb:hover { background:#004fba; }
+
+/* ===== Card ===== */
+.moto-card {
+  flex: 0 0 280px;
+  background:#fff; border-radius:14px; border:1px solid #e6e6e6;
+  box-shadow:0 6px 16px rgba(0,0,0,0.08);
+  padding:14px; display:flex; flex-direction:column; gap:10px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.moto-card:hover {
+  transform: translateY(-4px);
+  box-shadow:0 10px 22px rgba(0,0,0,0.12);
+}
+.moto-card img {
+  width:100%; height:210px; object-fit:cover; border-radius:10px; background:#ddd;
+}
+.moto-card h4 { margin:2px 0 0; font-size:16px; }
+.moto-card button {
+  margin-top:auto; border:none; cursor:pointer;
+  background:#0066e6; color:#fff; padding:10px 12px; border-radius:8px; font-weight:bold;
+}
+.moto-card button:hover { background:#004fba; }
+
+/* Botão central da Home */
+.btn-container { text-align:center; margin: 12px 0 36px; }
+.btn-estoque {
+  display:inline-block; background:#0066e6; color:#fff; text-decoration:none;
+  padding:12px 22px; border-radius:10px; font-weight:bold; box-shadow:0 6px 16px rgba(0,0,0,0.1);
+}
+.btn-estoque:hover { background:#004fba; }
+
+/* ===== Estoque ===== */
+.estoque { max-width:1200px; margin:0 auto; padding:20px; }
+.estoque h1 { text-align:center; margin: 10px 0 6px; }
+.estoque-sub { text-align:center; color:#666; margin-bottom:10px; }
+
+/* ===== Footer ===== */
+footer { background:#141414; color:#fff; margin-top: 30px; }
+.footer-content { max-width:1200px; margin:0 auto; padding:20px; text-align:center; }
+.footer-content a { color:#fff; }
+
+/* ===== WhatsApp Flutuante ===== */
+.whatsapp-float {
+  position:fixed; right:18px; bottom:18px; z-index:60;
+  background:#25D366; color:#111; font-weight:bold; text-decoration:none;
+  padding:12px 14px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,0.18);
+}
+.whatsapp-float:hover { filter:brightness(0.95); }
+
+/* ===== Responsivo ===== */
+@media (max-width: 1024px) {
+  .moto-card { flex-basis: 260px; }
+}
+@media (max-width: 768px) {
+  .topbar { flex-direction:column; gap:8px; }
+  .search-form input { min-width: 0; width: 100%; }
+  .main-nav a { margin-left: 12px; }
+  .hero { min-height: 280px; }
+  .hero h1 { font-size: 28px; }
+  .moto-card { flex-basis: 240px; }
+}
+@media (max-width: 480px) {
+  .main-header { flex-direction:column; gap:8px; }
+  .motos-container { padding-left: 12px; }
+  .moto-card { flex-basis: 84vw; }
+}

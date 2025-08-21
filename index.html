@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Black Motos 013</title>
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <!-- Topbar: busca + redes -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <form class="search-form" action="estoque.html">
+        <input type="text" name="q" placeholder="Buscar no estoque..." aria-label="Buscar no estoque" />
+        <button type="submit">Pesquisar</button>
+      </form>
+    </div>
+    <div class="topbar-right">
+      <a href="https://www.instagram.com/evertonmoy/" target="_blank" aria-label="Instagram">Instagram</a>
+      <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">Facebook</a>
+      <a href="https://wa.me/5513997730431" target="_blank" aria-label="WhatsApp">WhatsApp</a>
+      <a href="mailto:evertonmoyz@gmail.com" aria-label="E-mail">E-mail</a>
+    </div>
+  </div>
+
+  <!-- Header / Menu -->
+  <header class="main-header">
+    <div class="logo">Black Motos 013</div>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="estoque.html">Estoque</a>
+      <a href="https://wa.me/5513997730431" target="_blank">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Banner / Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Encontre sua próxima moto</h1>
+      <p>Negociação ágil pelo WhatsApp e entrega rápida.</p>
+      <a href="estoque.html" class="cta-estoque">Veja nosso estoque</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="destaques">
+      <h2>Motos em Destaque</h2>
+
+      <!-- Scooters -->
+      <div class="category-block">
+        <h3>Scooters</h3>
+        <div class="motos-container">
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?scooter,yamaha,nmax"
+                 alt="Yamaha NMax 160 2024 Preta"
+                 onerror="this.src='https://source.unsplash.com/featured/?scooter'">
+            <h4>Yamaha NMax 160 2024 Preta</h4>
+            <button onclick="negociar('Yamaha NMax 160 2024 Preta')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?scooter,honda,pcx"
+                 alt="Honda PCX 160 2025 Preta"
+                 onerror="this.src='https://source.unsplash.com/featured/?scooter'">
+            <h4>Honda PCX 160 2025 Preta</h4>
+            <button onclick="negociar('Honda PCX 160 2025 Preta')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?scooter,yamaha,xmax"
+                 alt="Yamaha XMAX 2023"
+                 onerror="this.src='https://source.unsplash.com/featured/?scooter'">
+            <h4>Yamaha XMAX 2023</h4>
+            <button onclick="negociar('Yamaha XMAX 2023')">Negociar</button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Street -->
+      <div class="category-block">
+        <h3>Street</h3>
+        <div class="motos-container">
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?honda,cg160,motorcycle"
+                 alt="Honda CG 160 2023 Vermelha"
+                 onerror="this.src='https://source.unsplash.com/featured/?motorcycle,street'">
+            <h4>Honda CG 160 2023 Vermelha</h4>
+            <button onclick="negociar('Honda CG 160 2023 Vermelha')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?yamaha,fazer250,motorcycle"
+                 alt="Yamaha Fazer 250"
+                 onerror="this.src='https://source.unsplash.com/featured/?motorcycle,street'">
+            <h4>Yamaha Fazer 250</h4>
+            <button onclick="negociar('Yamaha Fazer 250')">Negociar</button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Nakeds -->
+      <div class="category-block">
+        <h3>Nakeds</h3>
+        <div class="motos-container">
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?yamaha,mt03,naked"
+                 alt="Yamaha MT-03 Preta 2024"
+                 onerror="this.src='https://source.unsplash.com/featured/?naked,motorcycle'">
+            <h4>Yamaha MT-03 Preta 2024</h4>
+            <button onclick="negociar('Yamaha MT-03 Preta 2024')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?yamaha,mt07,naked"
+                 alt="Yamaha MT-07"
+                 onerror="this.src='https://source.unsplash.com/featured/?naked,motorcycle'">
+            <h4>Yamaha MT-07</h4>
+            <button onclick="negociar('Yamaha MT-07')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?yamaha,mt09,naked"
+                 alt="Yamaha MT-09"
+                 onerror="this.src='https://source.unsplash.com/featured/?naked,motorcycle'">
+            <h4>Yamaha MT-09</h4>
+            <button onclick="negociar('Yamaha MT-09')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?honda,twister,300"
+                 alt="Honda Twister 300 Vermelha"
+                 onerror="this.src='https://source.unsplash.com/featured/?naked,motorcycle'">
+            <h4>Honda Twister 300 Vermelha</h4>
+            <button onclick="negociar('Honda Twister 300 Vermelha')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?bmw,g310r"
+                 alt="BMW G 310 R"
+                 onerror="this.src='https://source.unsplash.com/featured/?naked,motorcycle'">
+            <h4>BMW G 310 R</h4>
+            <button onclick="negociar('BMW G 310 R')">Negociar</button>
+          </article>
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?kawasaki,z300"
+                 alt="Kawasaki Z300"
+                 onerror="this.src='https://source.unsplash.com/featured/?naked,motorcycle'">
+            <h4>Kawasaki Z300</h4>
+            <button onclick="negociar('Kawasaki Z300')">Negociar</button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Trail & Bigtrail -->
+      <div class="category-block">
+        <h3>Trail & Bigtrail</h3>
+        <div class="motos-container">
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?honda,nc750x,adventure"
+                 alt="Honda NC 750X Vermelha 2025"
+                 onerror="this.src='https://source.unsplash.com/featured/?adventure,motorcycle'">
+            <h4>Honda NC 750X Vermelha 2025</h4>
+            <button onclick="negociar('Honda NC 750X Vermelha 2025')">Negociar</button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Esportivas -->
+      <div class="category-block">
+        <h3>Esportivas</h3>
+        <div class="motos-container">
+          <article class="moto-card">
+            <img src="https://source.unsplash.com/featured/?bmw,s1000rr,supersport"
+                 alt="BMW S 1000 RR"
+                 onerror="this.src='https://source.unsplash.com/featured/?sportbike'">
+            <h4>BMW S 1000 RR</h4>
+            <button onclick="negociar('BMW S 1000 RR')">Negociar</button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Botão central para estoque -->
+      <div class="btn-container">
+        <a href="estoque.html" class="btn-estoque">Ver estoque completo</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-content">
+      <p>Santos - SP</p>
+      <p>WhatsApp: <a href="https://wa.me/5513997730431" target="_blank">13 99773-0431</a> • E-mail: <a href="mailto:evertonmoyz@gmail.com">evertonmoyz@gmail.com</a></p>
+      <p><a href="https://www.instagram.com/evertonmoy/" target="_blank">@evertonmoy</a></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Flutuante -->
+  <a href="https://wa.me/5513997730431" class="whatsapp-float" target="_blank" aria-label="WhatsApp">Whats</a>
+
+  <script>
+    function negociar(moto) {
+      const numero = "5513997730431";
+      const mensagem = `Tenho interesse na moto ${moto}`;
+      window.open(`https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`, '_blank');
+    }
+  </script>
+</body>
+</html>
